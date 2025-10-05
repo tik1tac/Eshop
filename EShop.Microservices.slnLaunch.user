@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "AuthService.API\\AuthService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CatalogService.API\\CatalogService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BucketService.API\\BucketService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "OrderService.API\\OrderService.API.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "PaymentService.API\\PaymentService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Gateway.API\\Gateway.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "NotificationService.API\\NotificationService.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

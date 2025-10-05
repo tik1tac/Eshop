@@ -1,0 +1,11 @@
+C:\Users\user\source\repos\EShop.Microservices\EShop.EventBus\bin\Debug\net9.0\EShop.EventBus.deps.json
+C:\Users\user\source\repos\EShop.Microservices\EShop.EventBus\bin\Debug\net9.0\EShop.EventBus.dll
+C:\Users\user\source\repos\EShop.Microservices\EShop.EventBus\bin\Debug\net9.0\EShop.EventBus.pdb
+C:\Users\user\source\repos\EShop.Microservices\EShop.EventBus\obj\Debug\net9.0\EShop.EventBus.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\EShop.Microservices\EShop.EventBus\obj\Debug\net9.0\EShop.EventBus.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\EShop.EventBus\obj\Debug\net9.0\EShop.EventBus.AssemblyInfo.cs
+C:\Users\user\source\repos\EShop.Microservices\EShop.EventBus\obj\Debug\net9.0\EShop.EventBus.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\EShop.EventBus\obj\Debug\net9.0\EShop.EventBus.dll
+C:\Users\user\source\repos\EShop.Microservices\EShop.EventBus\obj\Debug\net9.0\refint\EShop.EventBus.dll
+C:\Users\user\source\repos\EShop.Microservices\EShop.EventBus\obj\Debug\net9.0\EShop.EventBus.pdb
+C:\Users\user\source\repos\EShop.Microservices\EShop.EventBus\obj\Debug\net9.0\ref\EShop.EventBus.dll

@@ -1,0 +1,125 @@
+{
+    "Routes": [
+        //AUTH SERVICE
+      {
+        "UpstreamPathTemplate": "/auth/login",
+        "UpstreamHttpMethod": [ "Post" ],
+        "DownstreamScheme": "https",
+        "DownstreamPathTemplate": "/auth/login",
+        "DownstreamHostAndPorts": [
+          {
+            "Host": "localhost",
+            "Port": 5101
+          }
+        ],
+        "FileCacheOptions": {
+          "TtlSeconds": 10
+        }
+      },
+        {
+            "UpstreamPathTemplate": "/auth/reg",
+            "UpstreamHttpMethod": [ "Post" ],
+            "DownstreamScheme": "https",
+            "DownstreamPathTemplate": "/auth/reg",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5101
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/auth/logout",
+            "UpstreamHttpMethod": [ "Post" ],
+            "DownstreamScheme": "https",
+            "DownstreamPathTemplate": "/auth/logout",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5101
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/auth/refreshToken",
+            "UpstreamHttpMethod": [ "Post" ],
+            "DownstreamScheme": "https",
+            "DownstreamPathTemplate": "/auth/refreshToken",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5101
+                }
+            ]
+        },
+        // AUTH-USER
+        {
+            "UpstreamPathTemplate": "/address/Addresses",
+            "UpstreamHttpMethod": [ "Get" ],
+            "DownstreamPathTemplate": "/address/",
+            "DownstreamScheme": "https",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5101
+                }
+            ],
+            "AuthenticationOptions": {
+                "AuthenticationProviderKey": "Bearer",
+                "AllowedScopes": [ "shoe.read" ]
+            }
+        },
+        {
+            "UpstreamPathTemplate": "/address/update/{id}",
+            "UpstreamHttpMethod": [ "Put" ],
+            "DownstreamPathTemplate": "/address/{id}",
+            "DownstreamScheme": "https",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5101
+                }
+            ],
+            "AuthenticationOptions": {
+                "AuthenticationProviderKey": "Bearer",
+                "AllowedScopes": [ "shoe.read" ]
+            }
+        },
+        {
+            "UpstreamPathTemplate": "/address/create",
+            "UpstreamHttpMethod": [ "Post" ],
+            "DownstreamPathTemplate": "/address/",
+            "DownstreamScheme": "https",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5101
+                }
+            ],
+            "AuthenticationOptions": {
+                "AuthenticationProviderKey": "Bearer",
+                "AllowedScopes": [ "shoe.read" ]
+            }
+        },
+        {
+            "UpstreamPathTemplate": "/address/del/{id}",
+            "UpstreamHttpMethod": [ "Delete" ],
+            "DownstreamPathTemplate": "/address/",
+            "DownstreamScheme": "https",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5101
+                }
+            ],
+            "AuthenticationOptions": {
+                "AuthenticationProviderKey": "Bearer",
+                "AllowedScopes": [ "shoe.read" ]
+            }
+        },
+        //BUSKET
+    ],
+    "GlobalConfiguration": {
+        "BaseUrl": "https://localhost:5000"
+    }
+}

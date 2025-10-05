@@ -1,0 +1,17 @@
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\bin\Debug\net9.0\PaymentService.Core.deps.json
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\bin\Debug\net9.0\PaymentService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\bin\Debug\net9.0\PaymentService.Core.pdb
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\obj\Debug\net9.0\PaymentService.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\obj\Debug\net9.0\PaymentService.Core.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\obj\Debug\net9.0\PaymentService.Core.AssemblyInfo.cs
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\obj\Debug\net9.0\PaymentService.Core.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\obj\Debug\net9.0\PaymentService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\obj\Debug\net9.0\refint\PaymentService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\obj\Debug\net9.0\PaymentService.Core.pdb
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\obj\Debug\net9.0\ref\PaymentService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\bin\Debug\net9.0\PaymentService.Core.runtimeconfig.json
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\bin\Debug\net9.0\EShop.Shared.dll
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\bin\Debug\net9.0\EShop.Shared.pdb
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\obj\Debug\net9.0\PaymentService.Core.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\obj\Debug\net9.0\PaymentS.4C763225.Up2Date
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Core\obj\Debug\net9.0\PaymentService.Core.genruntimeconfig.cache

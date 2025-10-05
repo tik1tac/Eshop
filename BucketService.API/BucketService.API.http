@@ -1,0 +1,6 @@
+@BucketService.API_HostAddress = http://localhost:5240
+
+GET {{BucketService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

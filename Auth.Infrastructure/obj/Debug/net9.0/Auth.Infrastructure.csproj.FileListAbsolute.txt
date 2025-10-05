@@ -1,0 +1,17 @@
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\bin\Debug\net9.0\Auth.Infrastructure.deps.json
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\bin\Debug\net9.0\Auth.Infrastructure.dll
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\bin\Debug\net9.0\Auth.Infrastructure.pdb
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\bin\Debug\net9.0\Auth.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\bin\Debug\net9.0\EShop.Shared.dll
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\bin\Debug\net9.0\Auth.Core.pdb
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\bin\Debug\net9.0\EShop.Shared.pdb
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\obj\Debug\net9.0\Auth.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\obj\Debug\net9.0\Auth.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\obj\Debug\net9.0\Auth.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\obj\Debug\net9.0\Auth.Infrastructure.AssemblyInfo.cs
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\obj\Debug\net9.0\Auth.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\obj\Debug\net9.0\Auth.Inf.EC29ECAC.Up2Date
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\obj\Debug\net9.0\Auth.Infrastructure.dll
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\obj\Debug\net9.0\refint\Auth.Infrastructure.dll
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\obj\Debug\net9.0\Auth.Infrastructure.pdb
+C:\Users\user\source\repos\EShop.Microservices\Auth.Infrastructure\obj\Debug\net9.0\ref\Auth.Infrastructure.dll

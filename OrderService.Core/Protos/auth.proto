@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+option csharp_namespace = "AuthOrder.Grpc";
+
+package auth;
+
+// gRPC сервис для работы с пользователями
+service AuthOrderService {
+  // Метод для получения адреса клиента по userId
+  rpc GetUserAddress(GetUserAddressRequest) returns (GetUserAddressResponse);
+}
+
+// Запрос с userId
+message GetUserAddressRequest {
+  string userId = 1;
+}
+
+// Ответ с адресом клиента
+message GetUserAddressResponse {
+  string userId = 1;
+  Address address = 2;
+}
+
+// Адрес клиента
+message Address {
+    string Id=1;
+    string City = 2;
+    string State = 3;
+    string PostalCode = 4;
+    string Country = 5;
+}

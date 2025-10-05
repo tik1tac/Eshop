@@ -1,0 +1,2425 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.infrastructure\\diauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|solutionrelative:auth.infrastructure\\diauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D7088D-C109-432A-A0DE-5B834DC4ED90}|AuthService.API\\AuthService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\authservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D7088D-C109-432A-A0DE-5B834DC4ED90}|AuthService.API\\AuthService.API.csproj|solutionrelative:authservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D7088D-C109-432A-A0DE-5B834DC4ED90}|AuthService.API\\AuthService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\authservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{91D7088D-C109-432A-A0DE-5B834DC4ED90}|AuthService.API\\AuthService.API.csproj|solutionrelative:authservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\model\\busket\\bucket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\model\\busket\\bucket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\model\\busket\\busketitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\model\\busket\\busketitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D464CC5-EBE1-495F-ABC5-ED4A5C046024}|Gateway.API\\Gateway.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\gateway.api\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5D464CC5-EBE1-495F-ABC5-ED4A5C046024}|Gateway.API\\Gateway.API.csproj|solutionrelative:gateway.api\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D464CC5-EBE1-495F-ABC5-ED4A5C046024}|Gateway.API\\Gateway.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\gateway.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D464CC5-EBE1-495F-ABC5-ED4A5C046024}|Gateway.API\\Gateway.API.csproj|solutionrelative:gateway.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D7088D-C109-432A-A0DE-5B834DC4ED90}|AuthService.API\\AuthService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\authservice.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91D7088D-C109-432A-A0DE-5B834DC4ED90}|AuthService.API\\AuthService.API.csproj|solutionrelative:authservice.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D464CC5-EBE1-495F-ABC5-ED4A5C046024}|Gateway.API\\Gateway.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\gateway.api\\ocelot.json||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5D464CC5-EBE1-495F-ABC5-ED4A5C046024}|Gateway.API\\Gateway.API.csproj|solutionrelative:gateway.api\\ocelot.json||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\interfaces\\user\\iaddressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\interfaces\\user\\iaddressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D464CC5-EBE1-495F-ABC5-ED4A5C046024}|Gateway.API\\Gateway.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\gateway.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5D464CC5-EBE1-495F-ABC5-ED4A5C046024}|Gateway.API\\Gateway.API.csproj|solutionrelative:gateway.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16FC4E3-188B-40C7-87DD-3E81C9C9C825}|PaymentService.API\\PaymentService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A16FC4E3-188B-40C7-87DD-3E81C9C9C825}|PaymentService.API\\PaymentService.API.csproj|solutionrelative:paymentservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.infrastructure\\dipayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|solutionrelative:paymentservice.infrastructure\\dipayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16FC4E3-188B-40C7-87DD-3E81C9C9C825}|PaymentService.API\\PaymentService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16FC4E3-188B-40C7-87DD-3E81C9C9C825}|PaymentService.API\\PaymentService.API.csproj|solutionrelative:paymentservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.infrastructure\\dinotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|solutionrelative:notificationservice.infrastructure\\dinotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14B49BF3-73D9-4FD6-9BFF-6678A6520690}|BucketService.Infrastructure\\BucketService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\bucketservice.infrastructure\\dibucket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14B49BF3-73D9-4FD6-9BFF-6678A6520690}|BucketService.Infrastructure\\BucketService.Infrastructure.csproj|solutionrelative:bucketservice.infrastructure\\dibucket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.infrastructure\\diorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|solutionrelative:orderservice.infrastructure\\diorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.infrastructure\\persistance\\notificationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|solutionrelative:notificationservice.infrastructure\\persistance\\notificationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.core\\model\\paymentcreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|solutionrelative:notificationservice.core\\model\\paymentcreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.infrastructure\\persistance\\consumers\\ordercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|solutionrelative:paymentservice.infrastructure\\persistance\\consumers\\ordercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.core\\model\\paymentcreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|solutionrelative:paymentservice.core\\model\\paymentcreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.core\\model\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|solutionrelative:paymentservice.core\\model\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.infrastructure\\persistance\\consumers\\paymentcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|solutionrelative:notificationservice.infrastructure\\persistance\\consumers\\paymentcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.core\\model\\notificationtemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|solutionrelative:notificationservice.core\\model\\notificationtemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.infrastructure\\persistance\\consumers\\ordercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|solutionrelative:notificationservice.infrastructure\\persistance\\consumers\\ordercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.core\\model\\ordercreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|solutionrelative:notificationservice.core\\model\\ordercreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\services\\publisher\\ordercreatedpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\services\\publisher\\ordercreatedpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B16C0-F6B5-4FC1-821A-5A8F9262B073}|OrderService.API\\OrderService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B16C0-F6B5-4FC1-821A-5A8F9262B073}|OrderService.API\\OrderService.API.csproj|solutionrelative:orderservice.api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.core\\model\\notificationmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|solutionrelative:notificationservice.core\\model\\notificationmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.infrastructure\\notificationservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|solutionrelative:notificationservice.infrastructure\\notificationservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.core\\model\\ordercreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|solutionrelative:paymentservice.core\\model\\ordercreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.infrastructure\\persistance\\reopositories\\repositorywrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|solutionrelative:paymentservice.infrastructure\\persistance\\reopositories\\repositorywrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.core\\interfaces\\irepositorywrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|solutionrelative:paymentservice.core\\interfaces\\irepositorywrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.infrastructure\\persistence\\repository\\addressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|solutionrelative:auth.infrastructure\\persistence\\repository\\addressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\interfaces\\auth\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\interfaces\\auth\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\interfaces\\auth\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\interfaces\\auth\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.core\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|solutionrelative:paymentservice.core\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\model\\payment\\ordercreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\model\\payment\\ordercreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16FC4E3-188B-40C7-87DD-3E81C9C9C825}|PaymentService.API\\PaymentService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.api\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16FC4E3-188B-40C7-87DD-3E81C9C9C825}|PaymentService.API\\PaymentService.API.csproj|solutionrelative:paymentservice.api\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.infrastructure\\paymentservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|solutionrelative:paymentservice.infrastructure\\paymentservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\dtos\\createorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\dtos\\createorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\dtos\\createorderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\dtos\\createorderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\dtos\\createaddressdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\dtos\\createaddressdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\services\\stateorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\services\\stateorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\services\\grpc\\authgrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\services\\grpc\\authgrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3226442-3DDA-4523-A63E-23A8D3994CC3}|BucketService.Core\\BucketService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\bucketservice.core\\services\\grpc\\ordergrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3226442-3DDA-4523-A63E-23A8D3994CC3}|BucketService.Core\\BucketService.Core.csproj|solutionrelative:bucketservice.core\\services\\grpc\\ordergrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3226442-3DDA-4523-A63E-23A8D3994CC3}|BucketService.Core\\BucketService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\bucketservice.core\\model\\busketitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3226442-3DDA-4523-A63E-23A8D3994CC3}|BucketService.Core\\BucketService.Core.csproj|solutionrelative:bucketservice.core\\model\\busketitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\services\\grpc\\ordergrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\services\\grpc\\ordergrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3226442-3DDA-4523-A63E-23A8D3994CC3}|BucketService.Core\\BucketService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\bucketservice.core\\protos\\order.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{E3226442-3DDA-4523-A63E-23A8D3994CC3}|BucketService.Core\\BucketService.Core.csproj|solutionrelative:bucketservice.core\\protos\\order.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\services\\grpc\\busketgrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\services\\grpc\\busketgrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\protos\\order.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\protos\\order.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3226442-3DDA-4523-A63E-23A8D3994CC3}|BucketService.Core\\BucketService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\bucketservice.core\\model\\busket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3226442-3DDA-4523-A63E-23A8D3994CC3}|BucketService.Core\\BucketService.Core.csproj|solutionrelative:bucketservice.core\\model\\busket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\protos\\auth.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\protos\\auth.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\protos\\order.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\protos\\order.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\model\\auth\\sgippingaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\model\\auth\\sgippingaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\model\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\model\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\model\\shippingaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\model\\shippingaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\orderservice.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\orderservice.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0B9F90-ECE1-4F08-A60E-DB7E0BC9D73F}|CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.infrastructure\\dicatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0B9F90-ECE1-4F08-A60E-DB7E0BC9D73F}|CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj|solutionrelative:catalogservice.infrastructure\\dicatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\auth.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\auth.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3226442-3DDA-4523-A63E-23A8D3994CC3}|BucketService.Core\\BucketService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\bucketservice.core\\bucketservice.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E3226442-3DDA-4523-A63E-23A8D3994CC3}|BucketService.Core\\BucketService.Core.csproj|solutionrelative:bucketservice.core\\bucketservice.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\eshop.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\eshop.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75420418-DFB8-44B2-9486-61E08CB5E9E7}|CatalogService.API\\CatalogService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{75420418-DFB8-44B2-9486-61E08CB5E9E7}|CatalogService.API\\CatalogService.API.csproj|solutionrelative:catalogservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.infrastructure\\persistance\\reopositories\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|solutionrelative:paymentservice.infrastructure\\persistance\\reopositories\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A2F284-A119-496F-8B4F-D6C9827341D2}|NotificationService.API\\NotificationService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.api\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8A2F284-A119-496F-8B4F-D6C9827341D2}|NotificationService.API\\NotificationService.API.csproj|solutionrelative:notificationservice.api\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.core\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|solutionrelative:notificationservice.core\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.infrastructure\\persistance\\repositories\\repositorytemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|solutionrelative:notificationservice.infrastructure\\persistance\\repositories\\repositorytemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.infrastructure\\persistance\\repositories\\notificationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|solutionrelative:notificationservice.infrastructure\\persistance\\repositories\\notificationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.core\\interfaces\\inotificationtemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|solutionrelative:notificationservice.core\\interfaces\\inotificationtemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.infrastructure\\persistance\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9155F1AD-32B1-4601-882A-9CBB3C6B80C4}|NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|solutionrelative:notificationservice.infrastructure\\persistance\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.infrastructure\\persistance\\reopositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|solutionrelative:paymentservice.infrastructure\\persistance\\reopositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.infrastructure\\persistance\\paymentcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A218EF-52DD-4F90-9075-5A83F1EFD6D9}|PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj|solutionrelative:paymentservice.infrastructure\\persistance\\paymentcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A2F284-A119-496F-8B4F-D6C9827341D2}|NotificationService.API\\NotificationService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A8A2F284-A119-496F-8B4F-D6C9827341D2}|NotificationService.API\\NotificationService.API.csproj|solutionrelative:notificationservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A2F284-A119-496F-8B4F-D6C9827341D2}|NotificationService.API\\NotificationService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8A2F284-A119-496F-8B4F-D6C9827341D2}|NotificationService.API\\NotificationService.API.csproj|solutionrelative:notificationservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.core\\services\\notificationchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|solutionrelative:notificationservice.core\\services\\notificationchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\notificationservice.core\\services\\notificationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEECAAB2-2C9C-45EA-A763-EB44E00A3E39}|NotificationService.Core\\NotificationService.Core.csproj|solutionrelative:notificationservice.core\\services\\notificationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\validation\\ipipelinebehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\validation\\ipipelinebehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.infrastructure\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|solutionrelative:auth.infrastructure\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.infrastructure\\auth.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|solutionrelative:auth.infrastructure\\auth.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\validation\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\validation\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\exceptions\\exceptionhandlingmiddlware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\exceptions\\exceptionhandlingmiddlware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\exceptions\\invalidcredentialsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\exceptions\\invalidcredentialsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\validation\\query\\iqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\validation\\query\\iqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\validation\\query\\iquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\validation\\query\\iquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\validation\\command\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\validation\\command\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\validation\\command\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\validation\\command\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.core\\services\\paymentproccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|solutionrelative:paymentservice.core\\services\\paymentproccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.infrastructure\\persistence\\repository\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|solutionrelative:auth.infrastructure\\persistence\\repository\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.core\\services\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|solutionrelative:paymentservice.core\\services\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.infrastructure\\persistence\\authcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|solutionrelative:auth.infrastructure\\persistence\\authcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B16C0-F6B5-4FC1-821A-5A8F9262B073}|OrderService.API\\OrderService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{078B16C0-F6B5-4FC1-821A-5A8F9262B073}|OrderService.API\\OrderService.API.csproj|solutionrelative:orderservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91D7088D-C109-432A-A0DE-5B834DC4ED90}|AuthService.API\\AuthService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\authservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{91D7088D-C109-432A-A0DE-5B834DC4ED90}|AuthService.API\\AuthService.API.csproj|solutionrelative:authservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\paymentservice.core\\paymentservice.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CEF852F1-1832-4E48-8CAD-265DFEB18064}|PaymentService.Core\\PaymentService.Core.csproj|solutionrelative:paymentservice.core\\paymentservice.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D798B599-88FE-440B-8C6F-53002EFD8DC3}|BucketService.API\\BucketService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\bucketservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D798B599-88FE-440B-8C6F-53002EFD8DC3}|BucketService.API\\BucketService.API.csproj|solutionrelative:bucketservice.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D798B599-88FE-440B-8C6F-53002EFD8DC3}|BucketService.API\\BucketService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\bucketservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D798B599-88FE-440B-8C6F-53002EFD8DC3}|BucketService.API\\BucketService.API.csproj|solutionrelative:bucketservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B16C0-F6B5-4FC1-821A-5A8F9262B073}|OrderService.API\\OrderService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.api\\orderservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{078B16C0-F6B5-4FC1-821A-5A8F9262B073}|OrderService.API\\OrderService.API.csproj|solutionrelative:orderservice.api\\orderservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.infrastructure\\persistance\\ordercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|solutionrelative:orderservice.infrastructure\\persistance\\ordercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\model\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\model\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\model\\shippingaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\model\\shippingaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.infrastructure\\persistance\\repositories\\orderserv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|solutionrelative:orderservice.infrastructure\\persistance\\repositories\\orderserv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.infrastructure\\persistance\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|solutionrelative:orderservice.infrastructure\\persistance\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D798B599-88FE-440B-8C6F-53002EFD8DC3}|BucketService.API\\BucketService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\bucketservice.api\\controllers\\busketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D798B599-88FE-440B-8C6F-53002EFD8DC3}|BucketService.API\\BucketService.API.csproj|solutionrelative:bucketservice.api\\controllers\\busketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75420418-DFB8-44B2-9486-61E08CB5E9E7}|CatalogService.API\\CatalogService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75420418-DFB8-44B2-9486-61E08CB5E9E7}|CatalogService.API\\CatalogService.API.csproj|solutionrelative:catalogservice.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75420418-DFB8-44B2-9486-61E08CB5E9E7}|CatalogService.API\\CatalogService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75420418-DFB8-44B2-9486-61E08CB5E9E7}|CatalogService.API\\CatalogService.API.csproj|solutionrelative:catalogservice.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.core\\model\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|solutionrelative:catalogservice.core\\model\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.infrastructure\\persistence\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|solutionrelative:auth.infrastructure\\persistence\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\interfaces\\user\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\interfaces\\user\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\dtos\\address\\createupdateaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\dtos\\address\\createupdateaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.infrastructure\\persistence\\config\\configuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|solutionrelative:auth.infrastructure\\persistence\\config\\configuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.infrastructure\\persistance\\configuration\\configorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|solutionrelative:orderservice.infrastructure\\persistance\\configuration\\configorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.core\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CB9DB0-A48A-4CA4-B53A-33A1D7B86077}|OrderService.Core\\OrderService.Core.csproj|solutionrelative:orderservice.core\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.infrastructure\\persistance\\configuration\\configshipadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|solutionrelative:orderservice.infrastructure\\persistance\\configuration\\configshipadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.infrastructure\\persistance\\configuration\\configorderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|solutionrelative:orderservice.infrastructure\\persistance\\configuration\\configorderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B16C0-F6B5-4FC1-821A-5A8F9262B073}|OrderService.API\\OrderService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B16C0-F6B5-4FC1-821A-5A8F9262B073}|OrderService.API\\OrderService.API.csproj|solutionrelative:orderservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\orderservice.infrastructure\\orderservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3FC0BB53-B0BC-4A7D-B308-901A1791E8EC}|OrderService.Infrastructure\\OrderService.Infrastructure.csproj|solutionrelative:orderservice.infrastructure\\orderservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14B49BF3-73D9-4FD6-9BFF-6678A6520690}|BucketService.Infrastructure\\BucketService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\bucketservice.infrastructure\\persistance\\repositories\\casheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14B49BF3-73D9-4FD6-9BFF-6678A6520690}|BucketService.Infrastructure\\BucketService.Infrastructure.csproj|solutionrelative:bucketservice.infrastructure\\persistance\\repositories\\casheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3226442-3DDA-4523-A63E-23A8D3994CC3}|BucketService.Core\\BucketService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\bucketservice.core\\interfaces\\icasheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3226442-3DDA-4523-A63E-23A8D3994CC3}|BucketService.Core\\BucketService.Core.csproj|solutionrelative:bucketservice.core\\interfaces\\icasheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75420418-DFB8-44B2-9486-61E08CB5E9E7}|CatalogService.API\\CatalogService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75420418-DFB8-44B2-9486-61E08CB5E9E7}|CatalogService.API\\CatalogService.API.csproj|solutionrelative:catalogservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D798B599-88FE-440B-8C6F-53002EFD8DC3}|BucketService.API\\BucketService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\bucketservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D798B599-88FE-440B-8C6F-53002EFD8DC3}|BucketService.API\\BucketService.API.csproj|solutionrelative:bucketservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0B9F90-ECE1-4F08-A60E-DB7E0BC9D73F}|CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.infrastructure\\persistance\\repositories\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0B9F90-ECE1-4F08-A60E-DB7E0BC9D73F}|CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj|solutionrelative:catalogservice.infrastructure\\persistance\\repositories\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0B9F90-ECE1-4F08-A60E-DB7E0BC9D73F}|CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.infrastructure\\persistance\\catalogdatabasesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0B9F90-ECE1-4F08-A60E-DB7E0BC9D73F}|CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj|solutionrelative:catalogservice.infrastructure\\persistance\\catalogdatabasesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\logs\\correlationidmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\logs\\correlationidmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\logs\\correlationidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\logs\\correlationidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\metrics\\metricregistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\metrics\\metricregistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\metrics\\metricmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\metrics\\metricmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\metrics\\efmetricsinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\metrics\\efmetricsinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\eshop.shared\\secret\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBE2BDFA-328A-48ED-99A6-44C3A0586D06}|EShop.Shared\\EShop.Shared.csproj|solutionrelative:eshop.shared\\secret\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75420418-DFB8-44B2-9486-61E08CB5E9E7}|CatalogService.API\\CatalogService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{75420418-DFB8-44B2-9486-61E08CB5E9E7}|CatalogService.API\\CatalogService.API.csproj|solutionrelative:catalogservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.core\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|solutionrelative:catalogservice.core\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.core\\model\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|solutionrelative:catalogservice.core\\model\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0B9F90-ECE1-4F08-A60E-DB7E0BC9D73F}|CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.infrastructure\\persistance\\repositories\\productsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0B9F90-ECE1-4F08-A60E-DB7E0BC9D73F}|CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj|solutionrelative:catalogservice.infrastructure\\persistance\\repositories\\productsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.core\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|solutionrelative:catalogservice.core\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.core\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|solutionrelative:catalogservice.core\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.core\\interfaces\\iservicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|solutionrelative:catalogservice.core\\interfaces\\iservicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.infrastructure\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F709D33-3711-4D83-9832-30484A6C6830}|Auth.Infrastructure\\Auth.Infrastructure.csproj|solutionrelative:auth.infrastructure\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0B9F90-ECE1-4F08-A60E-DB7E0BC9D73F}|CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.infrastructure\\persistance\\repositories\\categoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0B9F90-ECE1-4F08-A60E-DB7E0BC9D73F}|CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj|solutionrelative:catalogservice.infrastructure\\persistance\\repositories\\categoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.core\\interfaces\\icategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|solutionrelative:catalogservice.core\\interfaces\\icategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.core\\catalogservice.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BBA3D802-9AB2-4291-98DC-A62102DF20E0}|CatalogService.Core\\CatalogService.Core.csproj|solutionrelative:catalogservice.core\\catalogservice.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75420418-DFB8-44B2-9486-61E08CB5E9E7}|CatalogService.API\\CatalogService.API.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.api\\catalogservice.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{75420418-DFB8-44B2-9486-61E08CB5E9E7}|CatalogService.API\\CatalogService.API.csproj|solutionrelative:catalogservice.api\\catalogservice.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0B9F90-ECE1-4F08-A60E-DB7E0BC9D73F}|CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\catalogservice.infrastructure\\catalogservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1F0B9F90-ECE1-4F08-A60E-DB7E0BC9D73F}|CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj|solutionrelative:catalogservice.infrastructure\\catalogservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\dtos\\loginreq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\dtos\\loginreq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\dtos\\registerreq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\dtos\\registerreq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|c:\\users\\user\\source\\repos\\eshop.microservices\\auth.core\\dtos\\tokenpair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35108C15-45B1-4672-8A6A-F867BB6A5959}|Auth.Core\\Auth.Core.csproj|solutionrelative:auth.core\\dtos\\tokenpair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Gateway.API\\ocelot.json",
+              "RelativeDocumentMoniker": "Gateway.API\\ocelot.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Gateway.API\\ocelot.json",
+              "RelativeToolTip": "Gateway.API\\ocelot.json",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAGkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-02T13:09:04.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Gateway.API\\Program.cs",
+              "RelativeDocumentMoniker": "Gateway.API\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Gateway.API\\Program.cs",
+              "RelativeToolTip": "Gateway.API\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAEcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T12:45:37.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OrderCreatedConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\Persistance\\Consumers\\OrderCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "PaymentService.Infrastructure\\Persistance\\Consumers\\OrderCreatedConsumer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\Persistance\\Consumers\\OrderCreatedConsumer.cs",
+              "RelativeToolTip": "PaymentService.Infrastructure\\Persistance\\Consumers\\OrderCreatedConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:12:35.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Model\\Payment.cs",
+              "RelativeDocumentMoniker": "PaymentService.Core\\Model\\Payment.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Model\\Payment.cs",
+              "RelativeToolTip": "PaymentService.Core\\Model\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:05:04.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DIPayment.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\DIPayment.cs",
+              "RelativeDocumentMoniker": "PaymentService.Infrastructure\\DIPayment.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\DIPayment.cs",
+              "RelativeToolTip": "PaymentService.Infrastructure\\DIPayment.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:04:48.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DINotification.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\DINotification.cs",
+              "RelativeDocumentMoniker": "NotificationService.Infrastructure\\DINotification.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\DINotification.cs",
+              "RelativeToolTip": "NotificationService.Infrastructure\\DINotification.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwE8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:43:02.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAddressRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Interfaces\\User\\IAddressRepository.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\Interfaces\\User\\IAddressRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Interfaces\\User\\IAddressRepository.cs",
+              "RelativeToolTip": "Auth.Core\\Interfaces\\User\\IAddressRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T12:07:50.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PaymentCreatedConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\Persistance\\Consumers\\PaymentCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "NotificationService.Infrastructure\\Persistance\\Consumers\\PaymentCreatedConsumer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\Persistance\\Consumers\\PaymentCreatedConsumer.cs",
+              "RelativeToolTip": "NotificationService.Infrastructure\\Persistance\\Consumers\\PaymentCreatedConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T12:24:31.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\AuthService.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AuthService.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\AuthService.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AuthService.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-01T14:00:26.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DIBucket.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Infrastructure\\DIBucket.cs",
+              "RelativeDocumentMoniker": "BucketService.Infrastructure\\DIBucket.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Infrastructure\\DIBucket.cs",
+              "RelativeToolTip": "BucketService.Infrastructure\\DIBucket.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAEoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T12:48:24.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PaymentCreated.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Model\\PaymentCreated.cs",
+              "RelativeDocumentMoniker": "PaymentService.Core\\Model\\PaymentCreated.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Model\\PaymentCreated.cs",
+              "RelativeToolTip": "PaymentService.Core\\Model\\PaymentCreated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T13:23:04.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaymentCreated.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Model\\PaymentCreated.cs",
+              "RelativeDocumentMoniker": "NotificationService.Core\\Model\\PaymentCreated.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Model\\PaymentCreated.cs",
+              "RelativeToolTip": "NotificationService.Core\\Model\\PaymentCreated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T13:17:43.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DIAuth.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\DIAuth.cs",
+              "RelativeDocumentMoniker": "Auth.Infrastructure\\DIAuth.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\DIAuth.cs",
+              "RelativeToolTip": "Auth.Infrastructure\\DIAuth.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAFIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T08:19:29.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NotificationTemplate.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Model\\NotificationTemplate.cs",
+              "RelativeDocumentMoniker": "NotificationService.Core\\Model\\NotificationTemplate.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Model\\NotificationTemplate.cs",
+              "RelativeToolTip": "NotificationService.Core\\Model\\NotificationTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:48:47.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bucket.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\Busket\\Bucket.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Model\\Busket\\Bucket.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\Busket\\Bucket.cs",
+              "RelativeToolTip": "OrderService.Core\\Model\\Busket\\Bucket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T19:33:20.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NotificationContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\Persistance\\NotificationContext.cs",
+              "RelativeDocumentMoniker": "NotificationService.Infrastructure\\Persistance\\NotificationContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\Persistance\\NotificationContext.cs",
+              "RelativeToolTip": "NotificationService.Infrastructure\\Persistance\\NotificationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T20:38:49.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BusketItem.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\Busket\\BusketItem.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Model\\Busket\\BusketItem.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\Busket\\BusketItem.cs",
+              "RelativeToolTip": "OrderService.Core\\Model\\Busket\\BusketItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T19:37:30.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderCreatedConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\Persistance\\Consumers\\OrderCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "NotificationService.Infrastructure\\Persistance\\Consumers\\OrderCreatedConsumer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\Persistance\\Consumers\\OrderCreatedConsumer.cs",
+              "RelativeToolTip": "NotificationService.Infrastructure\\Persistance\\Consumers\\OrderCreatedConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T12:21:42.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderCreated.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Model\\OrderCreated.cs",
+              "RelativeDocumentMoniker": "NotificationService.Core\\Model\\OrderCreated.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Model\\OrderCreated.cs",
+              "RelativeToolTip": "NotificationService.Core\\Model\\OrderCreated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T12:58:29.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\AuthService.API\\Program.cs",
+              "RelativeDocumentMoniker": "AuthService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\AuthService.API\\Program.cs",
+              "RelativeToolTip": "AuthService.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:08:00.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\AuthService.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuthService.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\AuthService.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AuthService.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:12:48.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Gateway.API\\ocelot.json",
+              "RelativeDocumentMoniker": "Gateway.API\\ocelot.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Gateway.API\\ocelot.json",
+              "RelativeToolTip": "Gateway.API\\ocelot.json",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAHcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-02T14:26:51.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DIOrder.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\DIOrder.cs",
+              "RelativeDocumentMoniker": "OrderService.Infrastructure\\DIOrder.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\DIOrder.cs",
+              "RelativeToolTip": "OrderService.Infrastructure\\DIOrder.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAFoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T08:46:52.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.API\\Program.cs",
+              "RelativeDocumentMoniker": "PaymentService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.API\\Program.cs",
+              "RelativeToolTip": "PaymentService.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:29:13.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "PaymentService.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.API\\appsettings.json",
+              "RelativeToolTip": "PaymentService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-31T14:11:17.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrderCreatedPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Services\\Publisher\\OrderCreatedPublisher.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Services\\Publisher\\OrderCreatedPublisher.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Services\\Publisher\\OrderCreatedPublisher.cs",
+              "RelativeToolTip": "OrderService.Core\\Services\\Publisher\\OrderCreatedPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T08:57:33.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Gateway.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Gateway.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Gateway.API\\appsettings.json",
+              "RelativeToolTip": "Gateway.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-21T12:17:39.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NotificationMessage.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Model\\NotificationMessage.cs",
+              "RelativeDocumentMoniker": "NotificationService.Core\\Model\\NotificationMessage.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Model\\NotificationMessage.cs",
+              "RelativeToolTip": "NotificationService.Core\\Model\\NotificationMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:46:08.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "NotificationService.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj",
+              "RelativeToolTip": "NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-02T11:28:38.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OrderCreated.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Model\\OrderCreated.cs",
+              "RelativeDocumentMoniker": "PaymentService.Core\\Model\\OrderCreated.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Model\\OrderCreated.cs",
+              "RelativeToolTip": "PaymentService.Core\\Model\\OrderCreated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T11:34:05.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RepositoryWrapper.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\Persistance\\Reopositories\\RepositoryWrapper.cs",
+              "RelativeDocumentMoniker": "PaymentService.Infrastructure\\Persistance\\Reopositories\\RepositoryWrapper.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\Persistance\\Reopositories\\RepositoryWrapper.cs",
+              "RelativeToolTip": "PaymentService.Infrastructure\\Persistance\\Reopositories\\RepositoryWrapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:06:08.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IRepositoryWrapper.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Interfaces\\IRepositoryWrapper.cs",
+              "RelativeDocumentMoniker": "PaymentService.Core\\Interfaces\\IRepositoryWrapper.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Interfaces\\IRepositoryWrapper.cs",
+              "RelativeToolTip": "PaymentService.Core\\Interfaces\\IRepositoryWrapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:05:12.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.API\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "OrderService.API\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.API\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "OrderService.API\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T13:43:19.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Interfaces\\Auth\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\Interfaces\\Auth\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Interfaces\\Auth\\IAuthService.cs",
+              "RelativeToolTip": "Auth.Core\\Interfaces\\Auth\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T08:25:06.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Interfaces\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "PaymentService.Core\\Interfaces\\IPaymentService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Interfaces\\IPaymentService.cs",
+              "RelativeToolTip": "PaymentService.Core\\Interfaces\\IPaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:32:37.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "OrderCreated.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\Payment\\OrderCreated.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Model\\Payment\\OrderCreated.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\Payment\\OrderCreated.cs",
+              "RelativeToolTip": "OrderService.Core\\Model\\Payment\\OrderCreated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:04:50.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.API\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "PaymentService.API\\Controllers\\PaymentController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.API\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "PaymentService.API\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:51:44.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PaymentService.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj",
+              "RelativeToolTip": "PaymentService.Infrastructure\\PaymentService.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-02T10:28:13.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CreateOrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\DTOs\\CreateOrderDto.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\DTOs\\CreateOrderDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\DTOs\\CreateOrderDto.cs",
+              "RelativeToolTip": "OrderService.Core\\DTOs\\CreateOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T10:38:00.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CreateOrderItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\DTOs\\CreateOrderItemDto.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\DTOs\\CreateOrderItemDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\DTOs\\CreateOrderItemDto.cs",
+              "RelativeToolTip": "OrderService.Core\\DTOs\\CreateOrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T10:38:20.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreateAddressDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\DTOs\\CreateAddressDto.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\DTOs\\CreateAddressDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\DTOs\\CreateAddressDto.cs",
+              "RelativeToolTip": "OrderService.Core\\DTOs\\CreateAddressDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T10:38:32.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Interfaces\\Auth\\ITokenService.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\Interfaces\\Auth\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Interfaces\\Auth\\ITokenService.cs",
+              "RelativeToolTip": "Auth.Core\\Interfaces\\Auth\\ITokenService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T08:25:15.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AddressRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Persistence\\Repository\\AddressRepository.cs",
+              "RelativeDocumentMoniker": "Auth.Infrastructure\\Persistence\\Repository\\AddressRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Persistence\\Repository\\AddressRepository.cs",
+              "RelativeToolTip": "Auth.Infrastructure\\Persistence\\Repository\\AddressRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T12:11:28.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "StateOrder.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Services\\StateOrder.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Services\\StateOrder.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Services\\StateOrder.cs",
+              "RelativeToolTip": "OrderService.Core\\Services\\StateOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:01:32.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AuthGrpcClient.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Services\\Grpc\\AuthGrpcClient.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Services\\Grpc\\AuthGrpcClient.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Services\\Grpc\\AuthGrpcClient.cs",
+              "RelativeToolTip": "OrderService.Core\\Services\\Grpc\\AuthGrpcClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T13:59:29.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "OrderGrpcService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Core\\Services\\Grpc\\OrderGrpcService.cs",
+              "RelativeDocumentMoniker": "BucketService.Core\\Services\\Grpc\\OrderGrpcService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Core\\Services\\Grpc\\OrderGrpcService.cs",
+              "RelativeToolTip": "BucketService.Core\\Services\\Grpc\\OrderGrpcService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T21:11:51.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "DICatalog.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Infrastructure\\DICatalog.cs",
+              "RelativeDocumentMoniker": "CatalogService.Infrastructure\\DICatalog.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Infrastructure\\DICatalog.cs",
+              "RelativeToolTip": "CatalogService.Infrastructure\\DICatalog.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAgwEsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:45:24.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "BusketItem.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Core\\Model\\BusketItem.cs",
+              "RelativeDocumentMoniker": "BucketService.Core\\Model\\BusketItem.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Core\\Model\\BusketItem.cs",
+              "RelativeToolTip": "BucketService.Core\\Model\\BusketItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T13:30:05.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "OrderGrpcService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Services\\Grpc\\OrderGrpcService.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\Services\\Grpc\\OrderGrpcService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Services\\Grpc\\OrderGrpcService.cs",
+              "RelativeToolTip": "Auth.Core\\Services\\Grpc\\OrderGrpcService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T13:57:04.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Busket.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Core\\Model\\Busket.cs",
+              "RelativeDocumentMoniker": "BucketService.Core\\Model\\Busket.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Core\\Model\\Busket.cs",
+              "RelativeToolTip": "BucketService.Core\\Model\\Busket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T13:26:10.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "auth.proto",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Protos\\auth.proto",
+              "RelativeDocumentMoniker": "OrderService.Core\\Protos\\auth.proto",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Protos\\auth.proto",
+              "RelativeToolTip": "OrderService.Core\\Protos\\auth.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-09-01T13:29:19.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "UserEntity.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Model\\UserEntity.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\Model\\UserEntity.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Model\\UserEntity.cs",
+              "RelativeToolTip": "Auth.Core\\Model\\UserEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T08:11:04.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ShippingAddress.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Model\\ShippingAddress.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\Model\\ShippingAddress.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Model\\ShippingAddress.cs",
+              "RelativeToolTip": "Auth.Core\\Model\\ShippingAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T11:17:44.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Auth.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Auth.Core.csproj",
+              "RelativeDocumentMoniker": "Auth.Core\\Auth.Core.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Auth.Core.csproj",
+              "RelativeToolTip": "Auth.Core\\Auth.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-20T13:40:25.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "OrderService.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\OrderService.Core.csproj",
+              "RelativeDocumentMoniker": "OrderService.Core\\OrderService.Core.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\OrderService.Core.csproj",
+              "RelativeToolTip": "OrderService.Core\\OrderService.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-30T08:46:07.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "BucketService.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Core\\BucketService.Core.csproj",
+              "RelativeDocumentMoniker": "BucketService.Core\\BucketService.Core.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Core\\BucketService.Core.csproj",
+              "RelativeToolTip": "BucketService.Core\\BucketService.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-29T13:05:21.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "order.proto",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Core\\Protos\\order.proto",
+              "RelativeDocumentMoniker": "BucketService.Core\\Protos\\order.proto",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Core\\Protos\\order.proto",
+              "RelativeToolTip": "BucketService.Core\\Protos\\order.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-08-31T11:27:17.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "order.proto",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Protos\\order.proto",
+              "RelativeDocumentMoniker": "OrderService.Core\\Protos\\order.proto",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Protos\\order.proto",
+              "RelativeToolTip": "OrderService.Core\\Protos\\order.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-08-31T12:51:09.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "BusketGrpcClient.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Services\\Grpc\\BusketGrpcClient.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Services\\Grpc\\BusketGrpcClient.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Services\\Grpc\\BusketGrpcClient.cs",
+              "RelativeToolTip": "OrderService.Core\\Services\\Grpc\\BusketGrpcClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T19:14:38.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "order.proto",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Protos\\order.proto",
+              "RelativeDocumentMoniker": "Auth.Core\\Protos\\order.proto",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Protos\\order.proto",
+              "RelativeToolTip": "Auth.Core\\Protos\\order.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-09-01T13:28:56.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "SgippingAddress.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\Auth\\SgippingAddress.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Model\\Auth\\SgippingAddress.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\Auth\\SgippingAddress.cs",
+              "RelativeToolTip": "OrderService.Core\\Model\\Auth\\SgippingAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T17:12:27.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "EShop.Shared.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\EShop.Shared.csproj",
+              "RelativeDocumentMoniker": "EShop.Shared\\EShop.Shared.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\EShop.Shared.csproj",
+              "RelativeToolTip": "EShop.Shared\\EShop.Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-21T18:06:35.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CatalogService.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CatalogService.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-01T13:51:52.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "NotificationController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.API\\Controllers\\NotificationController.cs",
+              "RelativeDocumentMoniker": "NotificationService.API\\Controllers\\NotificationController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.API\\Controllers\\NotificationController.cs",
+              "RelativeToolTip": "NotificationService.API\\Controllers\\NotificationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T21:57:04.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Application.cs",
+              "RelativeDocumentMoniker": "Auth.Infrastructure\\Application.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Application.cs",
+              "RelativeToolTip": "Auth.Infrastructure\\Application.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:33:27.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.API\\Program.cs",
+              "RelativeDocumentMoniker": "NotificationService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.API\\Program.cs",
+              "RelativeToolTip": "NotificationService.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAACBjwBAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:40:31.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Exceptions\\ValidationException.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "EShop.Shared\\Exceptions\\ValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:14:16.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "IQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Validation\\Query\\IQueryHandler.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Validation\\Query\\IQueryHandler.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Validation\\Query\\IQueryHandler.cs",
+              "RelativeToolTip": "EShop.Shared\\Validation\\Query\\IQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:11:55.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "NotificationChannel.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Services\\NotificationChannel.cs",
+              "RelativeDocumentMoniker": "NotificationService.Core\\Services\\NotificationChannel.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Services\\NotificationChannel.cs",
+              "RelativeToolTip": "NotificationService.Core\\Services\\NotificationChannel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:47:02.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "NotificationStatus.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Services\\NotificationStatus.cs",
+              "RelativeDocumentMoniker": "NotificationService.Core\\Services\\NotificationStatus.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Services\\NotificationStatus.cs",
+              "RelativeToolTip": "NotificationService.Core\\Services\\NotificationStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:47:11.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "NotificationService.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.API\\appsettings.json",
+              "RelativeToolTip": "NotificationService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-31T20:37:02.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Interfaces\\INotificationService.cs",
+              "RelativeDocumentMoniker": "NotificationService.Core\\Interfaces\\INotificationService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Interfaces\\INotificationService.cs",
+              "RelativeToolTip": "NotificationService.Core\\Interfaces\\INotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T20:48:29.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "PaymentServices.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\Persistance\\Reopositories\\PaymentServices.cs",
+              "RelativeDocumentMoniker": "PaymentService.Infrastructure\\Persistance\\Reopositories\\PaymentServices.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\Persistance\\Reopositories\\PaymentServices.cs",
+              "RelativeToolTip": "PaymentService.Infrastructure\\Persistance\\Reopositories\\PaymentServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:34:49.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "NotificationServices.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\Persistance\\Repositories\\NotificationServices.cs",
+              "RelativeDocumentMoniker": "NotificationService.Infrastructure\\Persistance\\Repositories\\NotificationServices.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\Persistance\\Repositories\\NotificationServices.cs",
+              "RelativeToolTip": "NotificationService.Infrastructure\\Persistance\\Repositories\\NotificationServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T20:56:35.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "RepositoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\Persistance\\Repositories\\RepositoryBase.cs",
+              "RelativeDocumentMoniker": "NotificationService.Infrastructure\\Persistance\\Repositories\\RepositoryBase.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\Persistance\\Repositories\\RepositoryBase.cs",
+              "RelativeToolTip": "NotificationService.Infrastructure\\Persistance\\Repositories\\RepositoryBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T20:58:18.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "INotificationTemplate.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Interfaces\\INotificationTemplate.cs",
+              "RelativeDocumentMoniker": "NotificationService.Core\\Interfaces\\INotificationTemplate.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Core\\Interfaces\\INotificationTemplate.cs",
+              "RelativeToolTip": "NotificationService.Core\\Interfaces\\INotificationTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T21:46:06.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "RepositoryTemplate.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\Persistance\\Repositories\\RepositoryTemplate.cs",
+              "RelativeDocumentMoniker": "NotificationService.Infrastructure\\Persistance\\Repositories\\RepositoryTemplate.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\NotificationService.Infrastructure\\Persistance\\Repositories\\RepositoryTemplate.cs",
+              "RelativeToolTip": "NotificationService.Infrastructure\\Persistance\\Repositories\\RepositoryTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T21:47:40.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ICommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Validation\\Command\\ICommandHandler.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Validation\\Command\\ICommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Validation\\Command\\ICommandHandler.cs",
+              "RelativeToolTip": "EShop.Shared\\Validation\\Command\\ICommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:11:48.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "IQuery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Validation\\Query\\IQuery.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Validation\\Query\\IQuery.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Validation\\Query\\IQuery.cs",
+              "RelativeToolTip": "EShop.Shared\\Validation\\Query\\IQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:11:36.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ValidationBehavior.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Validation\\ValidationBehavior.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Validation\\ValidationBehavior.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Validation\\ValidationBehavior.cs",
+              "RelativeToolTip": "EShop.Shared\\Validation\\ValidationBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:03:45.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "IPipelineBehavior.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Validation\\IPipelineBehavior.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Validation\\IPipelineBehavior.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Validation\\IPipelineBehavior.cs",
+              "RelativeToolTip": "EShop.Shared\\Validation\\IPipelineBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:02:20.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "PaymentContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\Persistance\\PaymentContext.cs",
+              "RelativeDocumentMoniker": "PaymentService.Infrastructure\\Persistance\\PaymentContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\Persistance\\PaymentContext.cs",
+              "RelativeToolTip": "PaymentService.Infrastructure\\Persistance\\PaymentContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:09:09.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "RepositoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\Persistance\\Reopositories\\RepositoryBase.cs",
+              "RelativeDocumentMoniker": "PaymentService.Infrastructure\\Persistance\\Reopositories\\RepositoryBase.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Infrastructure\\Persistance\\Reopositories\\RepositoryBase.cs",
+              "RelativeToolTip": "PaymentService.Infrastructure\\Persistance\\Reopositories\\RepositoryBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:35:24.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "ICommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Validation\\Command\\ICommand.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Validation\\Command\\ICommand.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Validation\\Command\\ICommand.cs",
+              "RelativeToolTip": "EShop.Shared\\Validation\\Command\\ICommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:11:25.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "PaymentProccess.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Services\\PaymentProccess.cs",
+              "RelativeDocumentMoniker": "PaymentService.Core\\Services\\PaymentProccess.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Services\\PaymentProccess.cs",
+              "RelativeToolTip": "PaymentService.Core\\Services\\PaymentProccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:49:36.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "ExceptionHandlingMiddlware.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Exceptions\\ExceptionHandlingMiddlware.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Exceptions\\ExceptionHandlingMiddlware.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Exceptions\\ExceptionHandlingMiddlware.cs",
+              "RelativeToolTip": "EShop.Shared\\Exceptions\\ExceptionHandlingMiddlware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:07:35.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Auth.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Auth.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Auth.Infrastructure\\Auth.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Auth.Infrastructure.csproj",
+              "RelativeToolTip": "Auth.Infrastructure\\Auth.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-20T07:32:01.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "PaymentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Services\\PaymentStatus.cs",
+              "RelativeDocumentMoniker": "PaymentService.Core\\Services\\PaymentStatus.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\Services\\PaymentStatus.cs",
+              "RelativeToolTip": "PaymentService.Core\\Services\\PaymentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:05:49.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "InvalidCredentialsException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Exceptions\\InvalidCredentialsException.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\Exceptions\\InvalidCredentialsException.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Exceptions\\InvalidCredentialsException.cs",
+              "RelativeToolTip": "Auth.Core\\Exceptions\\InvalidCredentialsException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:46:08.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "PaymentService.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\PaymentService.Core.csproj",
+              "RelativeDocumentMoniker": "PaymentService.Core\\PaymentService.Core.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\PaymentService.Core\\PaymentService.Core.csproj",
+              "RelativeToolTip": "PaymentService.Core\\PaymentService.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-31T14:02:15.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "OrderService.API.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.API\\OrderService.API.csproj",
+              "RelativeDocumentMoniker": "OrderService.API\\OrderService.API.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.API\\OrderService.API.csproj",
+              "RelativeToolTip": "OrderService.API\\OrderService.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-30T08:52:53.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\AuthService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthService.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\AuthService.API\\appsettings.json",
+              "RelativeToolTip": "AuthService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-20T09:50:17.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "OrderService.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.API\\appsettings.json",
+              "RelativeToolTip": "OrderService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-30T15:57:54.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "AuthContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Persistence\\AuthContext.cs",
+              "RelativeDocumentMoniker": "Auth.Infrastructure\\Persistence\\AuthContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Persistence\\AuthContext.cs",
+              "RelativeToolTip": "Auth.Infrastructure\\Persistence\\AuthContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T07:32:29.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "RepositoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Persistence\\Repository\\RepositoryBase.cs",
+              "RelativeDocumentMoniker": "Auth.Infrastructure\\Persistence\\Repository\\RepositoryBase.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Persistence\\Repository\\RepositoryBase.cs",
+              "RelativeToolTip": "Auth.Infrastructure\\Persistence\\Repository\\RepositoryBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:01:12.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "Auth.Core\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:59:35.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "OrderContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\Persistance\\OrderContext.cs",
+              "RelativeDocumentMoniker": "OrderService.Infrastructure\\Persistance\\OrderContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\Persistance\\OrderContext.cs",
+              "RelativeToolTip": "OrderService.Infrastructure\\Persistance\\OrderContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T08:53:26.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "OrderServ.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\Persistance\\Repositories\\OrderServ.cs",
+              "RelativeDocumentMoniker": "OrderService.Infrastructure\\Persistance\\Repositories\\OrderServ.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\Persistance\\Repositories\\OrderServ.cs",
+              "RelativeToolTip": "OrderService.Infrastructure\\Persistance\\Repositories\\OrderServ.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T10:36:12.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.API\\Program.cs",
+              "RelativeDocumentMoniker": "BucketService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.API\\Program.cs",
+              "RelativeToolTip": "BucketService.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T13:06:12.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BucketService.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BucketService.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-31T13:04:53.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Interfaces\\IOrderService.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Interfaces\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Interfaces\\IOrderService.cs",
+              "RelativeToolTip": "OrderService.Core\\Interfaces\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:21:17.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "RepositoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\Persistance\\Repositories\\RepositoryBase.cs",
+              "RelativeDocumentMoniker": "OrderService.Infrastructure\\Persistance\\Repositories\\RepositoryBase.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\Persistance\\Repositories\\RepositoryBase.cs",
+              "RelativeToolTip": "OrderService.Infrastructure\\Persistance\\Repositories\\RepositoryBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:59:10.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "OrderService.Core\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:59:22.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "BusketController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.API\\Controllers\\BusketController.cs",
+              "RelativeDocumentMoniker": "BucketService.API\\Controllers\\BusketController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.API\\Controllers\\BusketController.cs",
+              "RelativeToolTip": "BucketService.API\\Controllers\\BusketController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:56:15.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "CatalogService.API\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "CatalogService.API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T16:29:28.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "CatalogService.API\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "CatalogService.API\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwA0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:48:25.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\Order.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Model\\Order.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\Order.cs",
+              "RelativeToolTip": "OrderService.Core\\Model\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:30:48.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\OrderItem.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Model\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\OrderItem.cs",
+              "RelativeToolTip": "OrderService.Core\\Model\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:30:56.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "ShippingAddress.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\ShippingAddress.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\Model\\ShippingAddress.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\Model\\ShippingAddress.cs",
+              "RelativeToolTip": "OrderService.Core\\Model\\ShippingAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:31:07.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Interfaces\\User\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\Interfaces\\User\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Interfaces\\User\\IUserRepository.cs",
+              "RelativeToolTip": "Auth.Core\\Interfaces\\User\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:51:16.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "CreateUpdateAddress.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\DTOs\\Address\\CreateUpdateAddress.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\DTOs\\Address\\CreateUpdateAddress.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\DTOs\\Address\\CreateUpdateAddress.cs",
+              "RelativeToolTip": "Auth.Core\\DTOs\\Address\\CreateUpdateAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T12:08:50.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "ConfigUser.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Persistence\\Config\\ConfigUser.cs",
+              "RelativeDocumentMoniker": "Auth.Infrastructure\\Persistence\\Config\\ConfigUser.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Persistence\\Config\\ConfigUser.cs",
+              "RelativeToolTip": "Auth.Infrastructure\\Persistence\\Config\\ConfigUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T11:18:18.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "ConfigOrder.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\Persistance\\Configuration\\ConfigOrder.cs",
+              "RelativeDocumentMoniker": "OrderService.Infrastructure\\Persistance\\Configuration\\ConfigOrder.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\Persistance\\Configuration\\ConfigOrder.cs",
+              "RelativeToolTip": "OrderService.Infrastructure\\Persistance\\Configuration\\ConfigOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:41:00.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\DTOs\\OrderDto.cs",
+              "RelativeDocumentMoniker": "OrderService.Core\\DTOs\\OrderDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Core\\DTOs\\OrderDto.cs",
+              "RelativeToolTip": "OrderService.Core\\DTOs\\OrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T10:38:42.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\Model\\Products.cs",
+              "RelativeDocumentMoniker": "CatalogService.Core\\Model\\Products.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\Model\\Products.cs",
+              "RelativeToolTip": "CatalogService.Core\\Model\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:54:28.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Persistence\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Auth.Infrastructure\\Persistence\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\Persistence\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "Auth.Infrastructure\\Persistence\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:52:48.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 116,
+              "Title": "ConfigShipAdd.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\Persistance\\Configuration\\ConfigShipAdd.cs",
+              "RelativeDocumentMoniker": "OrderService.Infrastructure\\Persistance\\Configuration\\ConfigShipAdd.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\Persistance\\Configuration\\ConfigShipAdd.cs",
+              "RelativeToolTip": "OrderService.Infrastructure\\Persistance\\Configuration\\ConfigShipAdd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:42:56.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 117,
+              "Title": "ConfigOrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\Persistance\\Configuration\\ConfigOrderItem.cs",
+              "RelativeDocumentMoniker": "OrderService.Infrastructure\\Persistance\\Configuration\\ConfigOrderItem.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\Persistance\\Configuration\\ConfigOrderItem.cs",
+              "RelativeToolTip": "OrderService.Infrastructure\\Persistance\\Configuration\\ConfigOrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:42:43.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 118,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.API\\Program.cs",
+              "RelativeDocumentMoniker": "OrderService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.API\\Program.cs",
+              "RelativeToolTip": "OrderService.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T08:56:18.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 119,
+              "Title": "OrderService.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\OrderService.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "OrderService.Infrastructure\\OrderService.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\OrderService.Infrastructure\\OrderService.Infrastructure.csproj",
+              "RelativeToolTip": "OrderService.Infrastructure\\OrderService.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-30T08:46:41.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 123,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "BucketService.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.API\\appsettings.json",
+              "RelativeToolTip": "BucketService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-29T13:21:30.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 126,
+              "Title": "CorrelationIdMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Logs\\CorrelationIdMiddleware.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Logs\\CorrelationIdMiddleware.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Logs\\CorrelationIdMiddleware.cs",
+              "RelativeToolTip": "EShop.Shared\\Logs\\CorrelationIdMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:54:07.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 121,
+              "Title": "ICasheService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Core\\Interfaces\\ICasheService.cs",
+              "RelativeDocumentMoniker": "BucketService.Core\\Interfaces\\ICasheService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Core\\Interfaces\\ICasheService.cs",
+              "RelativeToolTip": "BucketService.Core\\Interfaces\\ICasheService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:34:21.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 120,
+              "Title": "CasheService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Infrastructure\\Persistance\\Repositories\\CasheService.cs",
+              "RelativeDocumentMoniker": "BucketService.Infrastructure\\Persistance\\Repositories\\CasheService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\BucketService.Infrastructure\\Persistance\\Repositories\\CasheService.cs",
+              "RelativeToolTip": "BucketService.Infrastructure\\Persistance\\Repositories\\CasheService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:39:15.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 122,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.API\\Program.cs",
+              "RelativeDocumentMoniker": "CatalogService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.API\\Program.cs",
+              "RelativeToolTip": "CatalogService.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T16:27:20.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 127,
+              "Title": "CorrelationIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Logs\\CorrelationIdHandler.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Logs\\CorrelationIdHandler.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Logs\\CorrelationIdHandler.cs",
+              "RelativeToolTip": "EShop.Shared\\Logs\\CorrelationIdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:56:02.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 128,
+              "Title": "MetricRegistory.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Metrics\\MetricRegistory.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Metrics\\MetricRegistory.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Metrics\\MetricRegistory.cs",
+              "RelativeToolTip": "EShop.Shared\\Metrics\\MetricRegistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:26:29.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 129,
+              "Title": "MetricMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Metrics\\MetricMiddleware.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Metrics\\MetricMiddleware.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Metrics\\MetricMiddleware.cs",
+              "RelativeToolTip": "EShop.Shared\\Metrics\\MetricMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:10:38.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 130,
+              "Title": "EfMetricsInterceptor.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Metrics\\EfMetricsInterceptor.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Metrics\\EfMetricsInterceptor.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Metrics\\EfMetricsInterceptor.cs",
+              "RelativeToolTip": "EShop.Shared\\Metrics\\EfMetricsInterceptor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T07:29:57.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 131,
+              "Title": "jwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Secret\\jwtSettings.cs",
+              "RelativeDocumentMoniker": "EShop.Shared\\Secret\\jwtSettings.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\EShop.Shared\\Secret\\jwtSettings.cs",
+              "RelativeToolTip": "EShop.Shared\\Secret\\jwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T16:40:47.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 124,
+              "Title": "ServiceManager.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Infrastructure\\Persistance\\Repositories\\ServiceManager.cs",
+              "RelativeDocumentMoniker": "CatalogService.Infrastructure\\Persistance\\Repositories\\ServiceManager.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Infrastructure\\Persistance\\Repositories\\ServiceManager.cs",
+              "RelativeToolTip": "CatalogService.Infrastructure\\Persistance\\Repositories\\ServiceManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T16:33:43.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 135,
+              "Title": "ProductsService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Infrastructure\\Persistance\\Repositories\\ProductsService.cs",
+              "RelativeDocumentMoniker": "CatalogService.Infrastructure\\Persistance\\Repositories\\ProductsService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Infrastructure\\Persistance\\Repositories\\ProductsService.cs",
+              "RelativeToolTip": "CatalogService.Infrastructure\\Persistance\\Repositories\\ProductsService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAewB8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:23:36.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 137,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\DTOs\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "CatalogService.Core\\DTOs\\ProductDTO.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\DTOs\\ProductDTO.cs",
+              "RelativeToolTip": "CatalogService.Core\\DTOs\\ProductDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:05:26.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 138,
+              "Title": "IServiceManager.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\Interfaces\\IServiceManager.cs",
+              "RelativeDocumentMoniker": "CatalogService.Core\\Interfaces\\IServiceManager.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\Interfaces\\IServiceManager.cs",
+              "RelativeToolTip": "CatalogService.Core\\Interfaces\\IServiceManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T16:32:56.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 132,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "CatalogService.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.API\\appsettings.json",
+              "RelativeToolTip": "CatalogService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-21T12:59:00.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 125,
+              "Title": "CatalogDatabaseSettings.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Infrastructure\\Persistance\\CatalogDatabaseSettings.cs",
+              "RelativeDocumentMoniker": "CatalogService.Infrastructure\\Persistance\\CatalogDatabaseSettings.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Infrastructure\\Persistance\\CatalogDatabaseSettings.cs",
+              "RelativeToolTip": "CatalogService.Infrastructure\\Persistance\\CatalogDatabaseSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T13:25:12.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 133,
+              "Title": "CategoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\DTOs\\CategoryDTO.cs",
+              "RelativeDocumentMoniker": "CatalogService.Core\\DTOs\\CategoryDTO.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\DTOs\\CategoryDTO.cs",
+              "RelativeToolTip": "CatalogService.Core\\DTOs\\CategoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:50:39.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 140,
+              "Title": "CategoriesService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Infrastructure\\Persistance\\Repositories\\CategoriesService.cs",
+              "RelativeDocumentMoniker": "CatalogService.Infrastructure\\Persistance\\Repositories\\CategoriesService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Infrastructure\\Persistance\\Repositories\\CategoriesService.cs",
+              "RelativeToolTip": "CatalogService.Infrastructure\\Persistance\\Repositories\\CategoriesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:23:44.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 136,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "CatalogService.Core\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "CatalogService.Core\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:05:56.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 141,
+              "Title": "ICategoriesService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\Interfaces\\ICategoriesService.cs",
+              "RelativeDocumentMoniker": "CatalogService.Core\\Interfaces\\ICategoriesService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\Interfaces\\ICategoriesService.cs",
+              "RelativeToolTip": "CatalogService.Core\\Interfaces\\ICategoriesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:06:07.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 143,
+              "Title": "CatalogService.API.http",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.API\\CatalogService.API.http",
+              "RelativeDocumentMoniker": "CatalogService.API\\CatalogService.API.http",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.API\\CatalogService.API.http",
+              "RelativeToolTip": "CatalogService.API\\CatalogService.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-21T13:59:04.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 134,
+              "Title": "Categories.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\Model\\Categories.cs",
+              "RelativeDocumentMoniker": "CatalogService.Core\\Model\\Categories.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\Model\\Categories.cs",
+              "RelativeToolTip": "CatalogService.Core\\Model\\Categories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:54:21.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 142,
+              "Title": "CatalogService.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\CatalogService.Core.csproj",
+              "RelativeDocumentMoniker": "CatalogService.Core\\CatalogService.Core.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Core\\CatalogService.Core.csproj",
+              "RelativeToolTip": "CatalogService.Core\\CatalogService.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-20T17:43:30.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 139,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\TokenService.cs",
+              "RelativeDocumentMoniker": "Auth.Infrastructure\\TokenService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Infrastructure\\TokenService.cs",
+              "RelativeToolTip": "Auth.Infrastructure\\TokenService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwD0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T09:38:32.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 144,
+              "Title": "CatalogService.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj",
+              "RelativeToolTip": "CatalogService.Infrastructure\\CatalogService.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-20T17:44:39.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 147,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\DTOs\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\DTOs\\AuthResponse.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\DTOs\\AuthResponse.cs",
+              "RelativeToolTip": "Auth.Core\\DTOs\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:06:19.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 149,
+              "Title": "TokenPair.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\DTOs\\TokenPair.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\DTOs\\TokenPair.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\DTOs\\TokenPair.cs",
+              "RelativeToolTip": "Auth.Core\\DTOs\\TokenPair.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T09:34:00.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 148,
+              "Title": "RegisterReq.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\DTOs\\RegisterReq.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\DTOs\\RegisterReq.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\DTOs\\RegisterReq.cs",
+              "RelativeToolTip": "Auth.Core\\DTOs\\RegisterReq.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T08:33:26.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 146,
+              "Title": "LoginReq.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\DTOs\\LoginReq.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\DTOs\\LoginReq.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\DTOs\\LoginReq.cs",
+              "RelativeToolTip": "Auth.Core\\DTOs\\LoginReq.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T08:33:18.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 145,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Auth.Core\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\EShop.Microservices\\Auth.Core\\Services\\AuthService.cs",
+              "RelativeToolTip": "Auth.Core\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwCUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T08:28:16.395Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

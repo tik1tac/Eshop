@@ -1,0 +1,12 @@
+C:\Users\user\source\repos\EShop.Microservices\EShop.Shared\bin\Debug\net9.0\EShop.Shared.deps.json
+C:\Users\user\source\repos\EShop.Microservices\EShop.Shared\bin\Debug\net9.0\EShop.Shared.dll
+C:\Users\user\source\repos\EShop.Microservices\EShop.Shared\bin\Debug\net9.0\EShop.Shared.pdb
+C:\Users\user\source\repos\EShop.Microservices\EShop.Shared\obj\Debug\net9.0\EShop.Shared.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\EShop.Microservices\EShop.Shared\obj\Debug\net9.0\EShop.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\EShop.Microservices\EShop.Shared\obj\Debug\net9.0\EShop.Shared.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\EShop.Shared\obj\Debug\net9.0\EShop.Shared.AssemblyInfo.cs
+C:\Users\user\source\repos\EShop.Microservices\EShop.Shared\obj\Debug\net9.0\EShop.Shared.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\EShop.Shared\obj\Debug\net9.0\EShop.Shared.dll
+C:\Users\user\source\repos\EShop.Microservices\EShop.Shared\obj\Debug\net9.0\refint\EShop.Shared.dll
+C:\Users\user\source\repos\EShop.Microservices\EShop.Shared\obj\Debug\net9.0\EShop.Shared.pdb
+C:\Users\user\source\repos\EShop.Microservices\EShop.Shared\obj\Debug\net9.0\ref\EShop.Shared.dll

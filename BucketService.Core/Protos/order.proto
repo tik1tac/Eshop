@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+option csharp_namespace = "BusketOrder.Grpc";
+
+package Bucket;
+
+message Busket{
+	string id=1;
+	string TotalAmount=2;
+	repeated BusketItem items = 3;
+}
+
+message BusketItem {
+	string Quantity = 1;
+	string Price =2;
+}
+
+service BusketServices {
+  rpc GetBusketById(GetBusketRequest) returns (BusketResponse);
+}
+
+message GetBusketRequest {
+  string BusketId = 1;
+}
+
+message BusketResponse {
+  string BusketId = 1;
+  repeated BusketItem items = 2;
+  string TotalAmount=3;
+}

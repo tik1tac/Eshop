@@ -1,0 +1,17 @@
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\bin\Debug\net9.0\PaymentService.Infrastructure.deps.json
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\bin\Debug\net9.0\PaymentService.Infrastructure.dll
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\bin\Debug\net9.0\PaymentService.Infrastructure.pdb
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\bin\Debug\net9.0\EShop.Shared.dll
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\bin\Debug\net9.0\PaymentService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\bin\Debug\net9.0\PaymentService.Core.pdb
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\bin\Debug\net9.0\EShop.Shared.pdb
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\obj\Debug\net9.0\PaymentService.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\obj\Debug\net9.0\PaymentService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\obj\Debug\net9.0\PaymentService.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\obj\Debug\net9.0\PaymentService.Infrastructure.AssemblyInfo.cs
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\obj\Debug\net9.0\PaymentService.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\obj\Debug\net9.0\PaymentS.C975F968.Up2Date
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\obj\Debug\net9.0\PaymentService.Infrastructure.dll
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\obj\Debug\net9.0\refint\PaymentService.Infrastructure.dll
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\obj\Debug\net9.0\PaymentService.Infrastructure.pdb
+C:\Users\user\source\repos\EShop.Microservices\PaymentService.Infrastructure\obj\Debug\net9.0\ref\PaymentService.Infrastructure.dll

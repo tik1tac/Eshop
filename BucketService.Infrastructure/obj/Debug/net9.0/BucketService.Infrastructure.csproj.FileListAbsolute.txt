@@ -1,0 +1,17 @@
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\bin\Debug\net9.0\BucketService.Infrastructure.deps.json
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\bin\Debug\net9.0\BucketService.Infrastructure.dll
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\bin\Debug\net9.0\BucketService.Infrastructure.pdb
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\bin\Debug\net9.0\BucketService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\bin\Debug\net9.0\EShop.Shared.dll
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\bin\Debug\net9.0\BucketService.Core.pdb
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\bin\Debug\net9.0\EShop.Shared.pdb
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\obj\Debug\net9.0\BucketService.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\obj\Debug\net9.0\BucketService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\obj\Debug\net9.0\BucketService.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\obj\Debug\net9.0\BucketService.Infrastructure.AssemblyInfo.cs
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\obj\Debug\net9.0\BucketService.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\obj\Debug\net9.0\BucketSe.6613531B.Up2Date
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\obj\Debug\net9.0\BucketService.Infrastructure.dll
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\obj\Debug\net9.0\refint\BucketService.Infrastructure.dll
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\obj\Debug\net9.0\BucketService.Infrastructure.pdb
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Infrastructure\obj\Debug\net9.0\ref\BucketService.Infrastructure.dll

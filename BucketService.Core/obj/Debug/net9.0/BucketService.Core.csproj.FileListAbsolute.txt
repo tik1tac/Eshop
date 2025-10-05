@@ -1,0 +1,15 @@
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\bin\Debug\net9.0\BucketService.Core.deps.json
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\bin\Debug\net9.0\BucketService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\bin\Debug\net9.0\BucketService.Core.pdb
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\bin\Debug\net9.0\EShop.Shared.dll
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\bin\Debug\net9.0\EShop.Shared.pdb
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\obj\Debug\net9.0\BucketService.Core.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\obj\Debug\net9.0\BucketService.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\obj\Debug\net9.0\BucketService.Core.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\obj\Debug\net9.0\BucketService.Core.AssemblyInfo.cs
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\obj\Debug\net9.0\BucketService.Core.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\obj\Debug\net9.0\BucketSe.7CFCD4C5.Up2Date
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\obj\Debug\net9.0\BucketService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\obj\Debug\net9.0\refint\BucketService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\obj\Debug\net9.0\BucketService.Core.pdb
+C:\Users\user\source\repos\EShop.Microservices\BucketService.Core\obj\Debug\net9.0\ref\BucketService.Core.dll

@@ -1,0 +1,15 @@
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\bin\Debug\net9.0\CatalogService.Core.deps.json
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\bin\Debug\net9.0\CatalogService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\bin\Debug\net9.0\CatalogService.Core.pdb
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\bin\Debug\net9.0\EShop.Shared.dll
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\bin\Debug\net9.0\EShop.Shared.pdb
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\obj\Debug\net9.0\CatalogService.Core.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\obj\Debug\net9.0\CatalogService.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\obj\Debug\net9.0\CatalogService.Core.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\obj\Debug\net9.0\CatalogService.Core.AssemblyInfo.cs
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\obj\Debug\net9.0\CatalogService.Core.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\obj\Debug\net9.0\CatalogS.E2D0005A.Up2Date
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\obj\Debug\net9.0\CatalogService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\obj\Debug\net9.0\refint\CatalogService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\obj\Debug\net9.0\CatalogService.Core.pdb
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Core\obj\Debug\net9.0\ref\CatalogService.Core.dll

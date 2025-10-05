@@ -1,0 +1,17 @@
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\bin\Debug\net9.0\CatalogService.Infrastructure.deps.json
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\bin\Debug\net9.0\CatalogService.Infrastructure.dll
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\bin\Debug\net9.0\CatalogService.Infrastructure.pdb
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\bin\Debug\net9.0\CatalogService.Core.dll
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\bin\Debug\net9.0\EShop.Shared.dll
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\bin\Debug\net9.0\CatalogService.Core.pdb
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\bin\Debug\net9.0\EShop.Shared.pdb
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\obj\Debug\net9.0\CatalogService.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\obj\Debug\net9.0\CatalogService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\obj\Debug\net9.0\CatalogService.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\obj\Debug\net9.0\CatalogService.Infrastructure.AssemblyInfo.cs
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\obj\Debug\net9.0\CatalogService.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\obj\Debug\net9.0\CatalogS.D3B3D49F.Up2Date
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\obj\Debug\net9.0\CatalogService.Infrastructure.dll
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\obj\Debug\net9.0\refint\CatalogService.Infrastructure.dll
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\obj\Debug\net9.0\CatalogService.Infrastructure.pdb
+C:\Users\user\source\repos\EShop.Microservices\CatalogService.Infrastructure\obj\Debug\net9.0\ref\CatalogService.Infrastructure.dll
